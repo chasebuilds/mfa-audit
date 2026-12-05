@@ -245,6 +245,7 @@ Pages read while building this (fetched 2026-12-05):
 
 - [access-review](https://github.com/chasebuilds/access-review): offline identity and access review for small organizations
 - [iam-policy-lab](https://github.com/chasebuilds/iam-policy-lab): offline AWS IAM policy evaluator and auditor
+- [ldap-lint](https://github.com/chasebuilds/ldap-lint): offline Active Directory export auditor
 
 ## License
 
