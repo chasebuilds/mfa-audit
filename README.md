@@ -241,6 +241,11 @@ Pages read while building this (fetched 2026-12-05):
   PSTN out-of-band is a restricted authenticator). Only the first part of this long page
   was read.
 
+## Related projects
+
+- [access-review](https://github.com/chasebuilds/access-review): offline identity and access review for small organizations
+- [iam-policy-lab](https://github.com/chasebuilds/iam-policy-lab): offline AWS IAM policy evaluator and auditor
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
